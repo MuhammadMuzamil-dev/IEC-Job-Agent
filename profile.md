@@ -2,10 +2,10 @@
 
 This repo is public, so do not put your phone number, email or home address here.
 
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+- Name: Muhammad Muzamil
+- City: Lahore, Pakistan (looking for remote work)
+- Looking for: Full Stack developer jobs
+- Skills: JavaScript, React-JS, Expressjs, MongoDB, NodeJS, Tailwind-CSS
+- Projects: StudyDesk LMS Portal/Software build with MERN Stack
+- Experience: 1 Year Frontend and 6 Months Backend Experience
 - Languages: Urdu, English
